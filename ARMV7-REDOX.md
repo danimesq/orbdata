@@ -10,17 +10,18 @@ The resources do not need to be compiled for AArch32. They do need to be
 present in the ARMv7 system image at the paths expected by Orbital and its
 applications.
 
-The OrbUtils launcher specifically loads its start-button icon from
-`/usr/share/icons/places/start-here.png`, which is present in this repository
-at `usr/share/icons/places/start-here.png`. Keep this installed path intact
-when assembling the ARMv7 image.
+The OrbUtils launcher loads its start-button artwork from
+`/usr/share/icons/places/start-here.svg`, provided by this repository at
+`usr/share/icons/places/start-here.svg`. The SVG is a packaged copy of the
+Rdux Dux mascot. The former `start-here.png` raster asset has been removed;
+the launcher renders the SVG at runtime through its existing `resvg` support.
+Keep the SVG path intact when assembling the system image.
 
 - Include the fonts, icons, and UI artwork in the ARMv7 package/image.
 - Ensure the `icons` submodule is initialized and pinned to the intended
   revision when assembling the resources.
 - Verify that resource paths and symlinks resolve in the installed image.
-- Check UI scaling and legibility on the Orange Pi One's display output; do not
-  assume a fixed 1080p mode for the H3 board.
+- Verify SVG rendering, transparency, UI scaling, and legibility on the Orange Pi One's display output; do not assume a fixed 1080p mode for the H3 board.
 
 ## Status
 
