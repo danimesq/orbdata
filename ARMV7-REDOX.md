@@ -10,6 +10,11 @@ The resources do not need to be compiled for AArch32. They do need to be
 present in the ARMv7 system image at the paths expected by Orbital and its
 applications.
 
+The OrbUtils launcher specifically loads its start-button icon from
+`/usr/share/icons/places/start-here.png`, which is present in this repository
+at `usr/share/icons/places/start-here.png`. Keep this installed path intact
+when assembling the ARMv7 image.
+
 - Include the fonts, icons, and UI artwork in the ARMv7 package/image.
 - Ensure the `icons` submodule is initialized and pinned to the intended
   revision when assembling the resources.
