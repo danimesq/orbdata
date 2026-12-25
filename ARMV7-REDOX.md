@@ -12,8 +12,9 @@ applications.
 
 The OrbUtils launcher loads its start-button artwork from
 `/usr/share/icons/places/start-here.svg`, provided by this repository at
-`usr/share/icons/places/start-here.svg`. The SVG is a packaged copy of the
-Rdux Dux mascot. The former `start-here.png` raster asset has been removed;
+`usr/share/icons/places/start-here.svg`. The SVG is based on the
+Rdux Dux mascot, with a square viewBox and transparent side margins so the
+launcher can fit the artwork into its square icon canvas without stretching it. The former `start-here.png` raster asset has been removed;
 the launcher renders the SVG at runtime through its existing `resvg` support.
 Keep the SVG path intact when assembling the system image.
 
